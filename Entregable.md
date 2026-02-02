@@ -155,8 +155,8 @@
 
 ---
 
-## 7. Páginas del sistema (7–9 en total)
-
+## 7. Páginas del sistema (7–9 en total) 
+<!-- Podriamos implementarlo -->
 **Obligatorias:**
 - Home
 - Login (con usuarios ficticios en LocalStorage)
@@ -171,39 +171,6 @@
 **Acceso restringido (Admin):**
 - Página A: (Nombre)
 - Página B: (Nombre)
-
----
-
-## 8. Tablas, filtros y gráficos
-
-Mínimo en 2 páginas:
-- Selector (menú desplegable) para filtrar datos.
-- Tabla con datos.
-- Gráfico con Chart.js.
-
-**Componentes reutilizables:**
-- `BaseTable.vue`
-- `BaseChart.vue`
-- (Opcional) `BaseSelect.vue`
-
----
-
-## 9. CRUDs implementados
-
-| Entidad | Crear | Leer | Actualizar | Eliminar |
-|--------|--------|------|------------|----------|
-| Entidad 1 | ⬜ | ⬜ | ⬜ | ⬜ |
-| Entidad 2 | ⬜ | ⬜ | ⬜ | ⬜ |
-
----
-
-## 10. README.md (raíz del repositorio)
-
-Debe incluir:
-- Cómo instalar dependencias
-- Cómo ejecutar el proyecto
-- Ruta principal de la aplicación
-- Usuarios ficticios por defecto
 
 ---
 
@@ -222,16 +189,7 @@ Capturas de las 3 secciones más importantes:
 
 ---
 
-## 12. Principios aplicados
-
-- DRY (Don’t Repeat Yourself)
-- ETC (Easier to Change)
-- Buenas prácticas discutidas en clase
-- Código limpio y documentado
-
----
-
-## 13. Información del autor en cada archivo
+## 12. Información del autor en cada archivo (Acceso regla de programacion)
 
 Cada archivo del proyecto debe incluir al inicio un comentario con:
 - Nombre del autor
