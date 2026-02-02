@@ -48,8 +48,7 @@
 
 **Diagrama de clases:**
 
-![Diagrama de clases](
-<img width="696" height="743" alt="image" src="https://github.com/user-attachments/assets/5b20c048-ae8e-4d8c-be0d-19ef708bd20c" />)
+<img width="696" height="743" alt="image" src="https://github.com/user-attachments/assets/5b20c048-ae8e-4d8c-be0d-19ef708bd20c" />
 
 ---
 
