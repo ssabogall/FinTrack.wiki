@@ -27,9 +27,8 @@
 ## 2. Modelo verbal definitivo
 
 ### Descripción del proyecto
-- Aquí tienes una **descripción pequeña y concisa**, integrando todo lo que has planteado:
 
-**FinTrack** es un dashboard web de finanzas personales diseñado para organizar, visualizar y optimizar la gestión financiera de los usuarios. La plataforma permite registrar y categorizar ingresos y gastos, aplicar filtros, analizar información mediante tablas y gráficos, e identificar claramente los gastos esenciales donde se concentra la mayor parte del presupuesto. Además, cuenta con un panel administrativo desde el cual se pueden gestionar usuarios, transacciones, categorías y metas de ahorro, ofreciendo una vista global y estructurada del comportamiento financiero dentro del sistema.
+**FinTrack** es un dashboard web de finanzas personales diseñado para organizar, visualizar y optimizar la gestión financiera de los usuarios. La plataforma permite registrar y categorizar ingresos y gastos, aplicar filtros, analizar información mediante tablas y gráficos, e identificar los gastos esenciales donde se concentra la mayor parte del presupuesto. Además, cuenta con un panel administrativo desde el cual se pueden gestionar usuarios, transacciones, categorías y metas de ahorro, ofreciendo una vista global y estructurada del comportamiento financiero dentro del sistema.
 
 
 ### Alcance del proyecto
