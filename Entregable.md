@@ -87,7 +87,6 @@
 ### 5.2 Estructura del Wiki
 
 #### Página principal (Wiki)
-- Descripción breve de la aplicación
 - Integrantes del equipo:
 - Santiago Gomez Ospina
 - Lucas Higuita Bedoya
