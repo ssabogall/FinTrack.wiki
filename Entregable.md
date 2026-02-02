@@ -12,7 +12,7 @@
 
 **Espacio para el logo del equipo:**
 
-![Logo del equipo](./logo.png)
+![Logo del equipo](./logo.png) (Lucas MPL peguelo)
 
 **Nombre del equipo / proyecto:**
 - Santiago Gomez Ospina
