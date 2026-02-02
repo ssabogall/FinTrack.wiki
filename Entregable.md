@@ -89,10 +89,9 @@
 #### Página principal (Wiki)
 - Descripción breve de la aplicación
 - Integrantes del equipo:
-  - (Nombre 1)
-  - (Nombre 2)
-  - (Nombre 3)
-  - (Nombre 4)
+- Santiago Gomez Ospina
+- Lucas Higuita Bedoya
+- Santiago Sabogal Lozano
 
 **Enlaces a páginas del Wiki:**
 - [Entregable](./Entregable.md)
