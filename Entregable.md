@@ -15,17 +15,22 @@
 ![Logo del equipo](./logo.png)
 
 **Nombre del equipo / proyecto:**
-- (Completar por el equipo)
+- Santiago Gomez Ospina
+- Lucas Higuita Bedoya
+- Santiago Sabogal Lozano
 
 **Breve descripción del logo (3–5 líneas):**
-- (Completar por el equipo)
+- Fiabilidad, sencilles y calidad con la experiencia del usuario, donde este tenga la certeza de que sus finanzas personales se van a tratar como si fueran las de nuestro propia billetera.
 
 ---
 
 ## 2. Modelo verbal definitivo
 
 ### Descripción del proyecto
-- (Explicar en qué consiste el proyecto)
+- Aquí tienes una **descripción pequeña y concisa**, integrando todo lo que has planteado:
+
+**FinTrack** es un dashboard web de finanzas personales diseñado para organizar, visualizar y optimizar la gestión financiera de los usuarios. La plataforma permite registrar y categorizar ingresos y gastos, aplicar filtros, analizar información mediante tablas y gráficos, e identificar claramente los gastos esenciales donde se concentra la mayor parte del presupuesto. Además, cuenta con un panel administrativo desde el cual se pueden gestionar usuarios, transacciones, categorías y metas de ahorro, ofreciendo una vista global y estructurada del comportamiento financiero dentro del sistema.
+
 
 ### Alcance del proyecto
 **Incluye:**
