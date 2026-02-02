@@ -1,3 +1,6 @@
-Welcome to the FinTrack wiki!
+# Welcome to the FinTrack wiki!
 
-* Entregable
+## Entregable
+
+## Reglas de programación y guía de estilo
+
