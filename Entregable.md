@@ -80,7 +80,7 @@
 - Repositorio compartido con el equipo: ✔ / ⬜
 
 **Enlace al repositorio:**
-- (Agregar URL)
+- [Repositorio)]https://github.com/ssabogall/FinTrack.git
 
 ---
 
