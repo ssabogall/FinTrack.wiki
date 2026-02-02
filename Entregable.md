@@ -41,25 +41,15 @@
 ### Actores involucrados
 - **Administrador**
 - **Usuario**
-- (Otros si aplican)
-
-### Beneficios de la propuesta
-- (Explicar el valor que aporta el sistema)
 
 ---
 
 ## 3. Diagrama de clases (Dominio de la aplicación)
 
-**Descripción del enfoque:**
-- El diagrama se enfoca en los modelos del negocio.
-- Incluye atributos tipados y relaciones entre clases.
-
-**Clases principales propuestas:**
-- (Aquí va la lista de clases reales de tu proyecto)
-
 **Diagrama de clases:**
 
-![Diagrama de clases](./diagrama_clases.png)
+![Diagrama de clases](
+<img width="696" height="743" alt="image" src="https://github.com/user-attachments/assets/5b20c048-ae8e-4d8c-be0d-19ef708bd20c" />)
 
 ---
 
