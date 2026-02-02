@@ -1,8 +1,22 @@
 # Welcome to the FinTrack wiki!
 
-## Entregable
+## About FinTrack
 
-* [Entregable](https://github.com/ssabogall/FinTrack/wiki/Entregable)
+TO DO
 
-## Reglas de programación y guía de estilo
+## Principle Links
+
+- **[Deliverable 1](Deliverable-1)** - Front-End (SPA)
+- **[Programming Style Guide](Programming-Style-Guide)** - Coding standards and best practices
+- **[Programming Rules](Programming-Rules)** - Development guidelines and conventions
+
+## Other Links
+
+- **[GitHub Workflow Rules](GitHub-Workflow-Rules)** - CI/CD and workflow guidelines
+
+## Team Members
+
+- Santiago Gómez Ospina
+- Santiago Sabogal
+- Lucas Higuita
 
