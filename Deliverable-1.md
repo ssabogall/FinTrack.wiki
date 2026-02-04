@@ -6,8 +6,6 @@
 
 <img width="770" height="300" alt="image" src="https://github.com/user-attachments/assets/5b0f0ee6-4f21-4dcd-ae82-b5be0e8dfbf0" />
 
-![Logo del equipo](./logo.png) (Lucas MPL peguelo)
-
 **Nombre del equipo / proyecto:**
 - Santiago Gomez Ospina
 - Lucas Higuita Bedoya
