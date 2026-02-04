@@ -22,19 +22,21 @@
 
 ### Descripción del proyecto
 
-**FinTrack** es un dashboard web de finanzas personales diseñado para organizar, visualizar y optimizar la gestión financiera de los usuarios. La plataforma permite registrar y categorizar ingresos y gastos, aplicar filtros, analizar información mediante tablas y gráficos, e identificar los gastos esenciales donde se concentra la mayor parte del presupuesto. Además, cuenta con un panel administrativo desde el cual se pueden gestionar usuarios, transacciones, categorías y metas de ahorro, ofreciendo una vista global y estructurada del comportamiento financiero dentro del sistema.
+**FinTrack** es un dashboard web de finanzas personales diseñado para organizar, visualizar y optimizar la gestión financiera de los usuarios. La plataforma permite registrar, clasificar y administrar ingresos y gastos de manera estructurada, facilitando el análisis del comportamiento financiero a través de tablas, indicadores clave (KPIs) y visualizaciones gráficas interactivas.
+
+El sistema ofrece funcionalidades para la gestión de categorías personalizadas, el seguimiento de metas de ahorro y la visualización de tendencias financieras mensuales, permitiendo a los usuarios tomar decisiones informadas sobre sus finanzas personales. Asimismo, FinTrack incorpora un panel administrativo que proporciona una vista global del sistema, desde el cual se pueden gestionar usuarios, monitorear estadísticas generales y generar reportes financieros consolidados.
 
 
 ### Alcance del proyecto
-**Incluye:**
-- (Listar lo que sí hará el sistema)
 
-**No incluye:**
-- (Listar lo que NO hará el sistema)
+FinTrack permite a los usuarios registrar y gestionar sus ingresos y gastos, clasificarlos mediante categorías personalizadas y visualizar su información financiera a través de indicadores clave y gráficos interactivos. El sistema incluye funcionalidades para el seguimiento de metas de ahorro y la visualización de tendencias financieras mensuales. Además, cuenta con un panel administrativo desde el cual se pueden gestionar usuarios y consultar estadísticas globales, así como generar reportes del sistema.
+
+El proyecto se limita a una aplicación web y no contempla integraciones con entidades financieras externas, transacciones monetarias reales ni asesoramiento financiero automatizado.
 
 ### Actores involucrados
-- **Administrador**
-- **Usuario**
+
+- **Administrador:** Usuario con permisos avanzados que gestiona los usuarios del sistema, supervisa estadísticas globales y genera reportes administrativos.
+- **Usuario:** Usuario final que registra y administra su información financiera personal, incluyendo transacciones, categorías y metas de ahorro, y visualiza su estado financiero a través del dashboard.
 
 ---
 
