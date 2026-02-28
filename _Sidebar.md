@@ -8,8 +8,8 @@
 ## 📝 Documentation
 
 ### </> Backend
-1. [Backend Programming Style Guide](Backend-Programming-Style-Guide)
-2. [Backend Programming Rules](Backend-Programming-Rules)
+[Backend Programming Style Guide](Backend-Programming-Style-Guide)
+[Backend Programming Rules](Backend-Programming-Rules)
 
 ### 🎨 Frontend
 1. [Frontend Programming Style Guide](Frontend-Programming-Style-Guide)
