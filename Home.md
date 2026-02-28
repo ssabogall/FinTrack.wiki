@@ -4,11 +4,19 @@
 
 TO DO
 
-## Principle Links
+## Derivelables
 
 - **[Deliverable 1](Deliverable-1)** - Front-End (SPA)
-- **[Programming Style Guide](Programming-Style-Guide)** - Coding standards and best practices
-- **[Programming Rules](Programming-Rules)** - Development guidelines and conventions
+
+## Backend Guides
+
+- **[Backend Programming Style Guide](Backend-Programming-Style-Guide)** - Coding standards and best practices
+- **[Backend Programming Rules](Backend-Programming-Rules)** - Development guidelines and conventions
+
+## Frontend Guides
+
+- **[Frontend Programming Style Guide](Backend-Programming-Style-Guide)** - Coding standards and best practices
+- **[Frontend Programming Rules](Backend-Programming-Rules)** - Development guidelines and conventions
 
 ## Other Links
 
