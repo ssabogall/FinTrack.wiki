@@ -15,5 +15,5 @@
 3. [Frontend Programming Style Guide](Frontend-Programming-Style-Guide)
 4. [Frontend Programming Rules](Frontend-Programming-Rules)
 
-### GitHub
+### 🌐 GitHub
 5. [GitHub Workflow Rules](GitHub-Workflow-Rules)
