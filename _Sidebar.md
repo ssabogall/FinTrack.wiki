@@ -12,8 +12,8 @@
 2. [Backend Programming Rules](Backend-Programming-Rules)
 
 ### 🎨 Frontend
-3. [Frontend Programming Style Guide](Frontend-Programming-Style-Guide)
-4. [Frontend Programming Rules](Frontend-Programming-Rules)
+1. [Frontend Programming Style Guide](Frontend-Programming-Style-Guide)
+2. [Frontend Programming Rules](Frontend-Programming-Rules)
 
 ### 🌐 GitHub
-5. [GitHub Workflow Rules](GitHub-Workflow-Rules)
+1. [GitHub Workflow Rules](GitHub-Workflow-Rules)
