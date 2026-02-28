@@ -7,6 +7,8 @@
 
 ## 📝 Documentation
 
-1. [Programming Style Guide](Programming-Style-Guide)
-2. [Programming Rules](Programming-Rules)
-3. [GitHub Workflow Rules](GitHub-Workflow-Rules)
+1. [Backend Programming Style Guide](Backend-Programming-Style-Guide)
+2. [Backend Programming Rules](Backend-Programming-Rules)
+3. [Frontend Programming Style Guide](Frontend-Programming-Style-Guide)
+4. [Frontend Programming Rules](Frontend-Programming-Rules)
+5. [GitHub Workflow Rules](GitHub-Workflow-Rules)
