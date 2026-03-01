@@ -66,10 +66,8 @@ Stores manage application state. They should represent a single domain or featur
 
 - **Single Responsibility**: Each store manages one domain (e.g., `user`, `transactions`, `categories`).
 - **Composition Style**: Prefer the setup/store syntax with `ref`, `computed`, and functions. Return only what needs to be exposed.
-- **Type Safety**: Type state, getters, and actions. Use interfaces from `interfaces/` for store data.
 - **No Direct Mutations**: Use actions to modify state. Avoid mutating store state from components directly when logic is involved.
-- **Getters for Derived State**: Use `computed` for derived values. Keep the store reactive and predictable.
-- **Async in Actions**: Handle API calls and async logic inside store actions. Return promises for components that need to react to completion.
+- **Always Typed**: Store state must always be typed.
 - **Store Naming**: Use camelCase for store IDs (e.g., `useUserStore`, `useTransactionStore`).
 
 ```typescript
@@ -78,25 +76,15 @@ import { defineStore } from 'pinia';
 import type { UserInterface } from '@/interfaces/UserInterface';
 
 export const useUserStore = defineStore('user', () => {
-  const user = ref<UserInterface | null>(null);
+  const users= ref<UserInterface[]>([]);
 
-  const isAuthenticated = computed(() => user.value !== null);
-
-  function setUser(newUser: UserInterface) {
-    user.value = newUser;
-  }
-
-  function clearUser() {
-    user.value = null;
-  }
-
-  return { user, isAuthenticated, setUser, clearUser };
+  return { users };
 });
 ```
 
 ---
 
-### Interfaces & Types
+### Interfaces
 
 Interfaces define the shape of data across the application. They ensure consistency and type safety.
 
@@ -104,16 +92,10 @@ Interfaces define the shape of data across the application. They ensure consiste
 - **Interface Naming**: Use PascalCase with the `Interface` suffix for data contracts.
 - **Documentation**: Document complex fields or relations. Group primitive attributes separately from relations.
 - **Consistency**: Use consistent property naming (camelCase). Align with backend API response structure.
-- **Optional vs Required**: Mark optional fields with `?`. Use `| null` when the value can be explicitly null.
 - **Dates**: Use `Date` type for date fields. Parse API strings to `Date` when needed.
 - **Relations**: Represent relations as IDs (`userId`, `categoryIds`) or typed arrays. Avoid circular dependencies.
 
 ```typescript
-/**
- * User entity from the API.
- * - id, name, email, password, role: core attributes
- * - transactionIds, goalIds: related entity IDs (null when not loaded)
- */
 export interface UserInterface {
   id: number;
   name: string;
