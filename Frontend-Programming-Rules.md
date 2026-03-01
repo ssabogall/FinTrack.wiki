@@ -1,3 +1,16 @@
+# FinTrack Frontend - Style Guide
+
+### Essential Rules
+
+These rules are mandatory and apply across the entire frontend codebase:
+
+1. **Typed Functions**: All methods and functions must define parameter types and return types. No implicit `any`.
+2. **Route–View Mapping**: Every route must be associated with a view component. No orphan routes.
+3. **Single File Components**: Every view must be defined as a Single File Component (SFC) with `.vue` extension.
+4. **Environment Variables**: Every environment variable must be defined in an `.env` file (and `.env.example` for documentation). Use the `VITE_` prefix for variables exposed to the client.
+
+---
+
 ### Components
 
 Components should stay clean, simple, and focused on presentation. Business logic belongs in composables, stores, or services.
@@ -5,6 +18,7 @@ Components should stay clean, simple, and focused on presentation. Business logi
 - **Single Responsibility**: Each component should do one thing well. Split large components into smaller, reusable ones.
 - **Composition API**: Use `<script setup lang="ts">` for all components. Prefer Composition API over Options API.
 - **Props & Emits**: Always define props with types. Use `defineProps<T>()` and `defineEmits<T>()` with TypeScript interfaces.
+- **Typed Functions**: All methods and functions must declare parameter types and return types (see Essential Rules).
 - **Clear Naming**: Use PascalCase for component files and multi-word names to avoid conflicts with HTML elements (e.g., `UserCard.vue`, `TransactionList.vue`).
 - **Thin Components**: Delegate data fetching, complex logic, and side effects to composables or stores.
 - **Template Structure**: Keep templates readable. Extract complex expressions into computed properties or methods.
@@ -36,6 +50,7 @@ defineEmits<{ (e: 'update'): void }>();
 
 Views are route-level components responsible for composing the page layout and orchestrating data. They should remain focused on structure and composition.
 
+- **Single File Components**: Every view must be a `.vue` SFC (see Essential Rules).
 - **Route Mapping**: Each route maps to a single view component in `views/`.
 - **File Naming**: Use PascalCase with the `View` suffix (e.g., `HomeView.vue`, `TransactionsView.vue`).
 - **Layout Composition**: Use `RouterView` in the main layout. Views render inside the layout defined in `App.vue`.
@@ -157,6 +172,7 @@ export function useAuth() {
 
 Routes define the navigation structure. Keep them simple, consistent, and aligned with the application structure.
 
+- **Route–View Association**: Every route must point to a view component (see Essential Rules).
 - **Named Routes**: Always use named routes. Reference them via `{ name: 'home' }` or `router.push({ name: 'transaction.show', params: { id } })`.
 - **Route Naming**: Use dot notation for nested concepts (e.g., `transaction.list`, `transaction.show`, `transaction.create`).
 - **Simple Paths**: Use descriptive, RESTful paths. Avoid verbs in the path—HTTP and route names convey the action.
@@ -186,7 +202,7 @@ Services handle API communication and external integrations. Keep them separate 
 - **Return Types**: Always return typed responses. Use interfaces for request/response shapes.
 - **Error Handling**: Throw or return typed errors. Let callers (stores, composables) handle user-facing messages.
 - **No Vue Imports**: Services should not import Vue or Pinia. They are plain TypeScript modules.
-- **Base URL**: Use environment variables or a shared config for API base URL.
+- **Base URL**: Use environment variables from `.env` for API base URL (see Essential Rules).
 
 ```typescript
 // services/api/transactionService.ts
@@ -221,6 +237,7 @@ export async function fetchTransactionById(id: number): Promise<TransactionInter
 
 ### General Conventions
 
+- **Environment Variables**: Define all env vars in `.env`. Add `.env.example` with placeholder values (no secrets). Use `VITE_` prefix for client-exposed variables.
 - **Imports**: Group imports: external packages first, then internal (`@/`). Use path alias `@/` for `src/`.
 - **Formatting**: Run `npm run format` (Prettier) and `npm run lint` (ESLint) before committing.
 - **TypeScript**: Enable strict mode. Avoid `any`. Use `unknown` when the type is truly unknown.
