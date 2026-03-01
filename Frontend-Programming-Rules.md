@@ -141,10 +141,12 @@ Routes define the navigation structure. Keep them simple, consistent, and aligne
 
 ```typescript
 const routes = [
-  { path: '/', name: 'home', component: HomeView, meta: { title: 'Dashboard' } },
-  { path: '/transactions', name: 'transaction.list', component: TransactionsView, meta: { title: 'Transactions' } },
-  { path: '/transactions/:id', name: 'transaction.show', component: TransactionDetailView, meta: { title: 'Transaction' } },
-  { path: '/transactions/create', name: 'transaction.create', component: TransactionCreateView, meta: { title: 'New Transaction', requiresAuth: true } },
+  {
+      path: '/profile',
+      name: 'profile',
+      component: ProfileView,
+      meta: { title: 'Profile', requiresAuth: true },
+   },
 ];
 ```
 
