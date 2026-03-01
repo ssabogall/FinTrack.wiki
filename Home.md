@@ -15,8 +15,8 @@ TO DO
 
 ## Frontend Guides
 
-- **[Frontend Programming Style Guide](Backend-Programming-Style-Guide)** - Coding standards and best practices
-- **[Frontend Programming Rules](Backend-Programming-Rules)** - Development guidelines and conventions
+- **[Frontend Programming Style Guide](Frontend-Programming-Style-Guide)** - Coding standards and best practices
+- **[Frontend Programming Rules](Frontend-Programming-Rules)** - Development guidelines and conventions
 
 ## Other Links
 
