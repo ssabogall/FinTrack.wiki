@@ -173,7 +173,7 @@ export function useAuth() {
 Routes define the navigation structure. Keep them simple, consistent, and aligned with the application structure.
 
 - **Route–View Association**: Every route must point to a view component.
-- **Routes **: must never directly reference reusable components
+- **Routes**: must never directly reference reusable components
 - **Named Routes**: Always use named routes. Reference them via `{ name: 'home' }`.
 - **Route Naming**: Use dot notation for nested concepts (e.g., `transaction.index`, `transaction.show`, `transaction.create`).
 - **Simple Paths**: Use descriptive, RESTful paths. Avoid verbs in the path—HTTP and route names convey the action.
