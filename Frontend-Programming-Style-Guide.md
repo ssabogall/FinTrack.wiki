@@ -7,7 +7,6 @@ Prettier and ESLint are code formatting and linting tools for the frontend. They
 
 - **Prettier**: Automatically formats code (indentation, quotes, semicolons, etc.).
 - **ESLint**: Detects errors, bad practices, and code quality issues.
-- **Integration**: `eslint-config-prettier` disables ESLint rules that conflict with Prettier.
 
 ### When and Where to Use Them?
 
@@ -57,22 +56,3 @@ Runs ESLint (and Oxlint) with auto-fix where possible and uses cache for faster 
 cd frontend
 npm run lint:eslint
 ```
-
-### Check Without Modifying Files
-
-To verify issues without applying changes:
-
-```bash
-# Prettier: check without writing
-npx prettier --check src/
-
-# ESLint: check without --fix
-npx eslint .
-```
-
-### Editor Integration
-
-Configure your editor for format on save:
-
-- **VS Code**: "Prettier - Code formatter" and "ESLint" extensions.
-- **Cursor**: includes built-in support for Prettier and ESLint.
