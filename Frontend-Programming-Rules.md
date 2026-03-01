@@ -8,6 +8,10 @@ These rules are mandatory and apply across the entire frontend codebase:
 2. **Route–View Mapping**: Every route must be associated with a view component. No orphan routes.
 3. **Single File Components**: Every view must be defined as a Single File Component (SFC) with `.vue` extension.
 4. **Environment Variables**: Every environment variable must be defined in an `.env` file (and `.env.example` for documentation). Use the `VITE_` prefix for variables exposed to the client.
+5. **Imports**: Group imports in alphabetical order within each group. External packages first, then internal (`@/`). Use path alias `@/` for `src/`.
+6. **Formatting**: Run `npm run format` (Prettier) and `npm run lint` (ESLint) before committing.
+7. **TypeScript**: Enable strict mode. Avoid `any`. Use `unknown` when the type is truly unknown.
+8. **Error Handling**: Handle errors at the appropriate layer. Show user-friendly messages in the UI.
 
 ---
 
@@ -170,12 +174,3 @@ Utils are **reusable logic with no dependency on domain or stores**: formatting,
 - **Usage**: Call from components or services as `Formatters.formatToCOP(price)` or `Formatters.formatDate(date)`.
 
 ---
-
-### General Conventions
-
-- **Environment Variables**: Define all env vars in `.env`. Add `.env.example` with placeholder values (no secrets). Use `VITE_` prefix for client-exposed variables.
-- **Imports**: Group imports: external packages first, then internal (`@/`). Use path alias `@/` for `src/`.
-- **Formatting**: Run `npm run format` (Prettier) and `npm run lint` (ESLint) before committing.
-- **TypeScript**: Enable strict mode. Avoid `any`. Use `unknown` when the type is truly unknown.
-- **Error Handling**: Handle errors at the appropriate layer. Show user-friendly messages in the UI.
-- **Accessibility**: Use semantic HTML. Include `alt` for images, `aria-*` when needed, and ensure keyboard navigation works.
