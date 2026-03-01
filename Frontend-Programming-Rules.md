@@ -172,22 +172,23 @@ export function useAuth() {
 
 Routes define the navigation structure. Keep them simple, consistent, and aligned with the application structure.
 
-- **Route–View Association**: Every route must point to a view component (see Essential Rules).
-- **Named Routes**: Always use named routes. Reference them via `{ name: 'home' }` or `router.push({ name: 'transaction.show', params: { id } })`.
-- **Route Naming**: Use dot notation for nested concepts (e.g., `transaction.list`, `transaction.show`, `transaction.create`).
+- **Route–View Association**: Every route must point to a view component.
+- **Routes **: must never directly reference reusable components
+- **Named Routes**: Always use named routes. Reference them via `{ name: 'home' }`.
+- **Route Naming**: Use dot notation for nested concepts (e.g., `transaction.index`, `transaction.show`, `transaction.create`).
 - **Simple Paths**: Use descriptive, RESTful paths. Avoid verbs in the path—HTTP and route names convey the action.
   - Good: `/transactions`, `/transactions/:id`, `/goals/create`
   - Avoid: `/getTransactions`, `/transactionDetails`
 - **Meta Fields**: Use `meta` for title, layout, or auth requirements. Access in components via `$route.meta`.
-- **Lazy Loading**: Use dynamic imports for route components to enable code splitting: `component: () => import('@/views/TransactionsView.vue')`.
 - **Parameter Naming**: Use meaningful param names (e.g., `:id`, `:transactionId`).
+- **Authentication guards**: Authentication guards must be defined in the router, not in views.
 
 ```typescript
 const routes = [
   { path: '/', name: 'home', component: HomeView, meta: { title: 'Dashboard' } },
   { path: '/transactions', name: 'transaction.list', component: TransactionsView, meta: { title: 'Transactions' } },
   { path: '/transactions/:id', name: 'transaction.show', component: TransactionDetailView, meta: { title: 'Transaction' } },
-  { path: '/transactions/create', name: 'transaction.create', component: TransactionCreateView, meta: { title: 'New Transaction' } },
+  { path: '/transactions/create', name: 'transaction.create', component: TransactionCreateView, meta: { title: 'New Transaction', requiresAuth: true } },
 ];
 ```
 
