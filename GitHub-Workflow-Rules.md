@@ -45,24 +45,25 @@ Use the format:
 
 #### Commit Best Practices
 
-- **Small, Atomic Commits:**
+**Small, Atomic Commits:**
 
-  - Each commit should address a single task or change.
-  - Avoid unrelated changes in one commit.
+- Each commit should address a single task or change.
+- Avoid unrelated changes in one commit.
 
-- **Commit Message Structure:**  
-  Use prefixes to indicate the type of change:
+**Commit Message Structure:**
+  
+Use prefixes to indicate the type of change:
 
-  **General Purpose Types:**
+**General Purpose Types:**
 
-  - `feat:` new features or functionality additions
-  - `fix:` bug fixes and error corrections
-  - `update:` general updates, improvements, or modifications to existing code
-  - `refactor:` code restructuring without adding features or fixing bugs
-  - `docs:` documentation updates or additions
-  - `style:` formatting, styling changes, or code cleanup (no logic changes)
-  - `test:` adding, updating, or fixing tests
-  - `chore:` maintenance tasks (dependencies, builds, configs, tooling)
+- `feat:` new features or functionality additions
+- `fix:` bug fixes and error corrections
+- `update:` general updates, improvements, or modifications to existing code
+- `refactor:` code restructuring without adding features or fixing bugs
+- `docs:` documentation updates or additions
+- `style:` formatting, styling changes, or code cleanup (no logic changes)
+- `test:` adding, updating, or fixing tests
+- `chore:` maintenance tasks (dependencies, builds, configs, tooling)
 
 **Message Format:**
 
