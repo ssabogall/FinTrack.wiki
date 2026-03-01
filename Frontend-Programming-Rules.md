@@ -165,7 +165,7 @@ Services encapsulate business logic and access to stores.
 
 
 
-## Utils (`src/utils/`)
+### Utils
 
 Utils are **reusable logic with no dependency on domain or stores**: formatting, generic validation, etc.
 
