@@ -13,14 +13,12 @@ These rules are mandatory and apply across the entire frontend codebase:
 
 ### Components
 
-Components should stay clean, simple, and focused on presentation. Business logic belongs in composables, stores, or services.
+Components are reusable UI building blocks and must not represent full pages.
 
 - **Single Responsibility**: Each component should do one thing well. Split large components into smaller, reusable ones.
-- **Composition API**: Use `<script setup lang="ts">` for all components. Prefer Composition API over Options API.
 - **Props & Emits**: Always define props with types. Use `defineProps<T>()` and `defineEmits<T>()` with TypeScript interfaces.
 - **Typed Functions**: All methods and functions must declare parameter types and return types (see Essential Rules).
 - **Clear Naming**: Use PascalCase for component files and multi-word names to avoid conflicts with HTML elements (e.g., `UserCard.vue`, `TransactionList.vue`).
-- **Thin Components**: Delegate data fetching, complex logic, and side effects to composables or stores.
 - **Template Structure**: Keep templates readable. Extract complex expressions into computed properties or methods.
 - **No Raw Logic in Template**: Avoid inline business logic. Use computed properties or methods for transformations.
 - **Organize by Feature**: Place shared components in `components/`. Group feature-specific components in subfolders (e.g., `components/transactions/`, `components/goals/`).
@@ -54,8 +52,10 @@ Views are route-level components responsible for composing the page layout and o
 - **Route Mapping**: Each route maps to a single view component in `views/`.
 - **File Naming**: Use PascalCase with the `View` suffix (e.g., `HomeView.vue`, `TransactionsView.vue`).
 - **Layout Composition**: Use `RouterView` in the main layout. Views render inside the layout defined in `App.vue`.
-- **Data Fetching**: Fetch data in `onMounted` or use composables. Avoid blocking the initial render when possible.
+- **Data Fetching**: All data fetching must be handled through services or stores.
 - **Meta Titles**: Set `meta.title` in route definitions for page titles. Access via `$route.meta.title`.
+- **Global State**: global state must be managed via Pinia stores
+- **Business Logic**: views must not contain business logic
 - **Organize by Feature**: Place views in folders when grouping by feature (e.g., `views/transactions/List.vue`, `views/goals/Create.vue`).
 
 ---
