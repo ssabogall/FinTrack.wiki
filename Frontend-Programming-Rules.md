@@ -10,8 +10,7 @@ These rules are mandatory and apply across the entire frontend codebase:
 4. **Environment Variables**: Every environment variable must be defined in an `.env` file (and `.env.example` for documentation). Use the `VITE_` prefix for variables exposed to the client.
 5. **Imports**: Group imports in alphabetical order within each group. External packages first, then internal (`@/`). Use path alias `@/` for `src/`.
 6. **Formatting**: Run `npm run format` (Prettier) and `npm run lint` (ESLint) before committing.
-7. **TypeScript**: Enable strict mode. Avoid `any`. Use `unknown` when the type is truly unknown.
-8. **Error Handling**: Handle errors at the appropriate layer. Show user-friendly messages in the UI.
+7. **Error Handling**: Handle errors at the appropriate layer. Show user-friendly messages in the UI.
 
 ---
 
