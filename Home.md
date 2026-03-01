@@ -4,7 +4,7 @@
 
 TO DO
 
-## Deriverables
+## Deliverables
 
 - **[Deliverable 1](Deliverable-1)** - Front-End (SPA)
 
