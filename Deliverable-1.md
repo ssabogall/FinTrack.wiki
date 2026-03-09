@@ -12,7 +12,7 @@
 - Santiago Sabogal Lozano
 
 **Breve descripción del logo (3–5 líneas):**
-- Fiabilidad, sencilles y calidad con la experiencia del usuario, donde este tenga la certeza de que sus finanzas personales se van a tratar como si fueran las de nuestro propia billetera.
+- FinTrack representa análisis, control y crecimiento financiero. La gráfica ascendente simboliza el progreso y la mejora en los resultados, mientras que la combinación de azul y verde transmite confianza, estabilidad y desarrollo económico. El concepto de la marca se centra en visualizar datos, hacer seguimiento y optimizar el rendimiento financiero.
 
 ---
 
