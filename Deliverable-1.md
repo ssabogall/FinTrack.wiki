@@ -175,10 +175,12 @@ Capturas de las 3 secciones más importantes:
    ![Home](./screenshots/home.png)
 
 2. Dashboard / Reportes  
-   ![Dashboard](./screenshots/dashboard.png)
+
+<img width="1843" height="908" alt="image" src="https://github.com/user-attachments/assets/a330c3d1-0acd-4ea5-ad80-2f2e1ddef023" />
 
 3. CRUD principal  
-   ![CRUD](./screenshots/crud.png)
+
+<img width="345" height="439" alt="image" src="https://github.com/user-attachments/assets/55eb0c46-555d-44aa-91ef-51cdb2b00f73" />
 
 ---
 
@@ -194,10 +196,10 @@ Cada archivo del proyecto debe incluir al inicio un comentario con:
 ## 14. Entrega final (Arquitecto)
 
 **Repositorio GitHub:**
-- (Pegar enlace)
+- (Enlace)[https://github.com/ssabogall/FinTrack]
 
 **Ruta de instancia GCP:**
-- (Pegar enlace)
+- (Enlace)[]
 
 **Correo enviado al docente:**
 - ✔ / ⬜
