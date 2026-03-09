@@ -42,8 +42,7 @@ El proyecto se limita a una aplicación web y no contempla integraciones con ent
 
 **Diagrama de clases:**
 
-<img width="696" height="743" alt="image" src="https://github.com/user-attachments/assets/5b20c048-ae8e-4d8c-be0d-19ef708bd20c" />
-
+<img width="611" height="658" alt="image" src="https://github.com/user-attachments/assets/fc441f0a-c948-4c7f-bc47-01ba4c10868e" />
 ---
 
 ## 4. Diagrama de arquitectura (Front-end SPA - Vue 3)
