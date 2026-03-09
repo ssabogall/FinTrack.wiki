@@ -130,7 +130,7 @@ El proyecto se limita a una aplicación web y no contempla integraciones con ent
 ### 5.5 GitHub Projects (Gestión de tareas)
 
 **Columnas del tablero:**
-- [Backlog] (https://github.com/users/ssabogall/projects/4)
+- (Backlog) [https://github.com/users/ssabogall/projects/4]
 - En progreso
 - En revisión (Arquitecto)
 - Hecho
