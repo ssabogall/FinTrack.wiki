@@ -100,7 +100,7 @@ El proyecto se limita a una aplicación web y no contempla integraciones con ent
 - ⬜ Uso de Linter (ESLint + Prettier)
 
 **Descripción:**
-- (Explicar cómo se aplicará la guía o el linter)
+- Después de haber realizado un cambio o de haber terminado un Requisito Funcional, se deben de correr los comandos para el Linter y el Prettier para que todo el proyecto siga el mismo formato y quede uniforme.
 
 ---
 
