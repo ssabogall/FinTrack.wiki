@@ -37,7 +37,7 @@ The project is limited to a web application and does not include integrations wi
 
 ## Architecture Diagram (Front-end SPA - Vue 3)
 
-<img width="1346" height="727" alt="image" src="https://github.com/user-attachments/assets/3110c0ad-f2d2-494b-a370-9656f83e496d" />
+<img width="1184" height="649" alt="image" src="https://github.com/user-attachments/assets/56a0c176-506b-4fc2-ae7a-7f1808f354bd" />
 
 ---
 
