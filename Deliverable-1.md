@@ -41,16 +41,20 @@ The project is limited to a web application and does not include integrations wi
 
 Screenshots of the 3 most important sections:
 
-1. Categories
+### Categories
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/49bd6159-3894-468a-852b-91e03779a77c" width="900">
 </p>
 
-2. Transactions
+### Transactions
 
-<img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/98b012c5-b87a-46c6-a2a7-9a0e5ad9af6d" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/98b012c5-b87a-46c6-a2a7-9a0e5ad9af6d" width="900">
+</p>
 
-3. Goals 
+### Goals 
 
-<img width="1919" height="924" alt="image" src="https://github.com/user-attachments/assets/1ae8d75b-053b-41b5-9eaf-1a9a94a71709" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1ae8d75b-053b-41b5-9eaf-1a9a94a71709" width="900">
+</p>
