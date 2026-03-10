@@ -43,7 +43,9 @@ Screenshots of the 3 most important sections:
 
 1. Categories
 
-<img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/49bd6159-3894-468a-852b-91e03779a77c" />
+<p align="center">
+  <img src="[./screenshots/goals.png](https://github.com/user-attachments/assets/49bd6159-3894-468a-852b-91e03779a77c)" width="900">
+</p>
 
 2. Transactions
 
