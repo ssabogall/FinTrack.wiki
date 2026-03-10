@@ -2,6 +2,8 @@
 
 <img width="770" height="300" alt="image" src="https://github.com/user-attachments/assets/5b0f0ee6-4f21-4dcd-ae82-b5be0e8dfbf0" />
 
+
+
 FinTrack represents financial analysis, control, and growth. The upward graph symbolizes progress and improvement in results, while the combination of blue and green conveys trust, stability, and economic development. The brand concept focuses on visualizing data, tracking performance, and optimizing financial outcomes.
 
 ---
