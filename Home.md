@@ -2,7 +2,7 @@
 
 ## About FinTrack
 
-TO DO
+FinTrack is a personal finance web dashboard designed to organize, visualize, and optimize users' financial management. The platform allows users to record, categorize, and manage income and expenses in a structured way, facilitating the analysis of financial behavior through tables, key performance indicators (KPIs), and interactive graphical visualizations.
 
 ## Deliverables
 
