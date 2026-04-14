@@ -7,6 +7,7 @@ FinTrack is a personal finance web dashboard designed to organize, visualize, an
 ## Deliverables
 
 - **[Deliverable 1](Deliverable-1)** - Front-End (SPA)
+- **[Deliverable 2](Deliverable-2)** - FullStack Project
 
 ## Backend Guides
 
