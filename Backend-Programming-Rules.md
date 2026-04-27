@@ -10,7 +10,6 @@ These rules are mandatory and apply across the entire backend codebase:
 - **Thin controllers**: controllers only orchestrate request/response flow; business logic belongs in services.
 - **Services own business logic**: business rules, validations, and repository coordination must live in services.
 - **Feature modules**: organize by domain (`books`, `auth`, `users`) including `module`, `controller`, `service`, `dto`, and `entities`.
-- **Validation first**: all API inputs must use DTOs with `class-validator`.
 - **Global API prefix**: keep `api` as the global prefix.
 - **CORS configuration**: declare allowed origins explicitly through environment variables.
 - **Pre-commit quality**: run `npm run format` and `npm run lint` before committing.
@@ -21,12 +20,12 @@ These rules are mandatory and apply across the entire backend codebase:
 
 ### Feature-Based Structure
 
-Group code by domain inside `src/` using plural folder names:
+Group code by domain inside `src/`:
 
-- `src/books/`
-- `src/users/`
+- `src/category/`
+- `src/user/`
 - `src/auth/`
-- `src/manufacturers/`
+- `src/goal/`
 
 Each feature must include:
 
