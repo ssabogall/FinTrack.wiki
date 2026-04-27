@@ -110,30 +110,9 @@ Error rule mapping:
 ## DTOs and Validation
 
 - Every endpoint input must be represented by class-based DTOs.
-- Validate fields with `class-validator` (`@IsString`, `@IsInt`, `@IsUUID`, `@IsOptional`, etc.).
-- Convert runtime types with `class-transformer` and `@Type`.
-- Build update DTOs with `PartialType(CreateXDto)`.
 - Do not use entities as input DTOs.
 - Keep DTOs in each feature’s `dto/` folder.
 
-Example:
-
-```ts
-export class CreateReviewDto {
-  @IsInt()
-  @Type(() => Number)
-  bookId: number;
-
-  @Min(1)
-  @Max(5)
-  @Type(() => Number)
-  rating: number;
-
-  @IsString()
-  @Length(1, 500)
-  comment: string;
-}
-```
 
 ## Entities and Persistence (TypeORM)
 
