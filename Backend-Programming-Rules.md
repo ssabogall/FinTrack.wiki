@@ -117,17 +117,13 @@ Error rule mapping:
 ## Entities and Persistence (TypeORM)
 
 - Define entities using TypeORM decorators.
-- Declare explicit column constraints (`length`, `nullable`, `unique`, `type`).
-- Include timestamps (`@CreateDateColumn`, `@UpdateDateColumn`) when applicable.
 - Define relationships explicitly (`ManyToOne`, `OneToMany`, `JoinColumn`) with strict typing.
-- Prefer UUID IDs in new domains with `@PrimaryGeneratedColumn('uuid')`.
 - In existing number-based domains, keep consistency until a formal migration is planned.
 - Avoid `synchronize: true` in production; use migrations.
 
 ## Authentication and Authorization
 
 - Keep authentication/authorization encapsulated in the `auth` module.
-- Use JWT through `JwtModule` and `JwtService`.
 - Extract Bearer token from `Authorization` header in guard helpers.
 - Attach validated JWT payload to `request.user` in guards.
 - Protect sensitive routes with `AuthGuard`.
@@ -164,18 +160,8 @@ Before opening a PR or making a commit:
 ```bash
 npm run format
 npm run lint
-npm run test
 ```
 
-Minimum checklist:
-
-- [ ] DTOs include validation
-- [ ] Controllers are business-logic free
-- [ ] Services throw proper domain exceptions
-- [ ] Explicit typing for parameters and returns
-- [ ] Imports are ordered
-- [ ] Module is registered in `AppModule`
-- [ ] Environment variables are documented
 
 ## Quick Anti-Patterns
 
@@ -188,23 +174,6 @@ Avoid the following:
 - Verb-based routes (`/getUsers`, `/deleteBook/:id`).
 - Coupling auth logic into non-`auth` features.
 
-## Reference Example (Controller + Service)
-
-Expected pattern:
-
-```ts
-// controller
-@Post()
-create(@Body() dto: CreateBookDto): Promise<Book> {
-  return this.booksService.create(dto);
-}
-
-// service
-async create(dto: CreateBookDto): Promise<Book> {
-  const entity = this.booksRepository.create(dto);
-  return this.booksRepository.save(entity);
-}
-```
 
 ---
 
