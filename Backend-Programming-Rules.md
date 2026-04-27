@@ -78,7 +78,6 @@ In `src/main.ts`:
 - Keep `app.setGlobalPrefix('api')`.
 - Configure CORS with explicit origins.
 
-```
 
 ## Controllers
 
