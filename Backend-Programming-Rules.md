@@ -43,15 +43,6 @@ Each feature must include:
 - **DTO**: validated request/response contracts.
 - **Entity**: database mapping and relationships.
 
-## Case, Naming, and Files
-
-- **Folders**: plural and domain-based (`books`, `reviews`, `auth`).
-- **DTO files**: kebab-case with Nest suffix (`create-book.dto.ts`, `update-book.dto.ts`).
-- **Classes/interfaces/types**: PascalCase.
-- **Variables/functions/methods**: camelCase.
-- **Controller/service/module/entity file names**: kebab-case + standard suffix (`books.controller.ts`, `books.service.ts`).
-- **Route naming**: use plural REST resources (`/books`, `/reviews`, `/users`).
-
 ## Imports
 
 Mandatory block order:
@@ -69,12 +60,12 @@ Rules:
 Example:
 
 ```ts
-// External imports
+// external imports
 import { Body, Controller, Get, Param, Post } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import type { Repository } from 'typeorm';
 
-// Internal imports
+// internal imports
 import { CreateBookDto } from './dto/create-book.dto';
 import { Book } from './entities/book.entity';
 import { BooksService } from './books.service';
@@ -86,21 +77,7 @@ In `src/main.ts`:
 
 - Keep `app.setGlobalPrefix('api')`.
 - Configure CORS with explicit origins.
-- Configure global `ValidationPipe` with:
-  - `whitelist: true`
-  - `forbidNonWhitelisted: true`
-  - `transform: true`
 
-Recommended example:
-
-```ts
-app.useGlobalPipes(
-  new ValidationPipe({
-    whitelist: true,
-    forbidNonWhitelisted: true,
-    transform: true,
-  }),
-);
 ```
 
 ## Controllers
