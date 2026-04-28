@@ -10,7 +10,7 @@
 
 ### Front-end SPA - Vue 3
 
-<img width="1184" height="649" alt="image" src="https://github.com/user-attachments/assets/56a0c176-506b-4fc2-ae7a-7f1808f354bd" />
+<img width="1066" height="645" alt="image" src="https://github.com/user-attachments/assets/51730e4f-336b-4ee8-9c55-f6370c064157" />
 
 ### Back-end API REST - NestJs
 
