@@ -9,8 +9,10 @@
 ### FullStack Architecture
 
 ### Front-end SPA - Vue 3
-<img width="1184" height="649" alt="image" src="https://github.com/user-attachments/assets/bb862ed9-de0b-4bf0-82b7-d7f72abbbb33" />
+<img width="1996" height="1032" alt="DiagramaArquitecturaFrontEnd (1)" src="https://github.com/user-attachments/assets/cfe9a5f2-26d5-414d-9b4e-2f9de73848d1" />
 
 ### Back-end API REST - NestJs
+<img width="1841" height="971" alt="DiagramaArquitecturaBackEnd" src="https://github.com/user-attachments/assets/9c7e6e28-da66-46a3-97ec-38de6551b8fd" />
+
 
 ---
